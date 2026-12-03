@@ -29,22 +29,25 @@
   background: #fff3cd;
   border: 1px solid #ffeaa7;
   border-radius: 9px;
-  padding: 15px 18px;
   max-width: 640px;
+  width: fit-content;
   margin: 10px auto;
   font-family: 'Lora', serif;
   font-size: 15px;
-  line-height: 1.7;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
   flex-wrap: wrap;
 }
-
-.pred-text {
-  flex: 1;
-  min-width: 180px;
+.prediction-ann {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1rem;
+  box-shadow: 0 -2px 8px rgba(0,0,0,.25);
 }
 
 .pred-btn {

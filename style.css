@@ -969,7 +969,7 @@ time {
   .prediction-ann,
   .announcement {
     background: #24252a !important;
-    border: 0;
+    /* border: 0; */
   }
 
   .patreon-box {
